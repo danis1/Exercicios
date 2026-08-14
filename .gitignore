@@ -1,0 +1,16 @@
+# Compilação Java
+/bin/
+/out/
+*.class
+
+# Configurações IDE
+.idea/
+*.iml
+*.iws
+.settings/
+.project
+.classpath
+
+# Sistema Operacional
+.DS_Store
+Thumbs.db
